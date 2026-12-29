@@ -1,16 +1,13 @@
-## Hi there 👋
+# GamingCafeMap
 
-<!--
-**gamingcafemap/gamingcafemap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Independent directory of gaming cafes, PC lounges & airport gaming lounges. Counted, not scraped.**
 
-Here are some ideas to get you started:
+GamingCafeMap is an independent directory of 225+ hand-verified gaming cafes, esports arenas, and airside airport gaming lounges across 8 countries. Every listing is checked manually for real PC counts, 1-hour walk-in rates, hours, hardware specs, and Priority Pass access.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 Website: https://gamingcafemap.com/
+- ✉️ Contact: hello@gamingcafemap.com
+- 💼 LinkedIn: https://www.linkedin.com/company/gamingcafemap/
+- 𝕏 X: https://x.com/gamingcafemap
+- 🎮 Twitch: https://www.twitch.tv/gamingcafemap
+
+Know a gaming cafe we're missing? Email us and we'll check it.
