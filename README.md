@@ -9,5 +9,6 @@ GamingCafeMap is an independent directory of 225+ hand-verified gaming cafes, es
 - 💼 LinkedIn: https://www.linkedin.com/company/gamingcafemap/
 - 𝕏 X: https://x.com/gamingcafemap
 - 🎮 Twitch: https://www.twitch.tv/gamingcafemap
+- 📝 Changelog: [https://github.com/gamingcafemap/gamingcafemap/blob/main/CHANGELOG.md](https://github.com/gamingcafemap/gamingcafemap/blob/main/CHANGELOG.md)
 
 Know a gaming cafe we're missing? Email us and we'll check it.
